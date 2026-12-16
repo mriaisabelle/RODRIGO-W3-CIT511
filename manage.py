@@ -14,7 +14,7 @@ class Order:
     def __str__(self):
         return (
             f"{self.customer}: {self.quantity} x {self.item} "
-            f"(${self.total():.2f})"
+            f"(Php{self.total():.2f})"
         )
 
     def to_dict(self):
@@ -27,9 +27,9 @@ class Order:
 
 
 orders = [
-    Order("Isabelle", "keyboard", 2, 49.99),
-    Order("Nick", "mouse", 3, 19.50),
-    Order("Bless", "notebook", 11, 2.25),
+    Order("Isabelle", "keyboard", 2, 4999),
+    Order("Nick", "mouse", 3, 999),
+    Order("Bless", "notebook", 11, 59),
 ]
 
 for order in orders:
