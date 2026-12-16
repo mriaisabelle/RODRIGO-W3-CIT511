@@ -27,9 +27,9 @@ class Order:
 
 
 orders = [
-    Order("Maya", "keyboard", 2, 49.99),
-    Order("Liam", "mouse", 3, 19.50),
-    Order("Ava", "notebook", 11, 2.25),
+    Order("Isabelle", "keyboard", 2, 49.99),
+    Order("Nick", "mouse", 3, 19.50),
+    Order("Bless", "notebook", 11, 2.25),
 ]
 
 for order in orders:
